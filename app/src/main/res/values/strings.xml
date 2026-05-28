@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Counter</string>
+    <string name="counter_unit_singular">Tag</string>
+    <string name="counter_unit_plural">Tage</string>
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_start_date">Startdatum</string>
+    <string name="settings_reset">Counter zurücksetzen</string>
+    <string name="dialog_reset_title">Counter zurücksetzen?</string>
+    <string name="dialog_reset_message">Das Startdatum wird auf heute gesetzt. Möchtest du fortfahren?</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_reset">Zurücksetzen</string>
+    <string name="action_ok">OK</string>
+    <string name="action_back">Zurück</string>
+    <string name="cd_open_settings">Einstellungen öffnen</string>
+</resources>
